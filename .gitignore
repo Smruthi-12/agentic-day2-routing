@@ -1,0 +1,127 @@
+# ================================
+# Environment variables (CRITICAL)
+# ================================
+.env
+.env.*
+!.env.example
+
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+
+# ================================
+# Virtual environments
+# ================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ================================
+# Jupyter Notebook
+# ================================
+.ipynb_checkpoints/
+
+# ================================
+# Logs
+# ================================
+logs/
+*.log
+
+# ================================
+# VS Code / IDE
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ================================
+# OS files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Vector databases
+# ================================
+chroma/
+chroma_db/
+*.sqlite3
+*.sqlite
+*.db
+faiss_index/
+*.faiss
+*.index
+
+# ================================
+# Embeddings / model artifacts
+# ================================
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+
+# ================================
+# Cache directories
+# ================================
+.cache/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# ================================
+# LangChain / LangGraph
+# ================================
+.langchain/
+.langgraph/
+
+# ================================
+# Data files (optional - adjust as needed)
+# ================================
+data/
+*.csv
+*.parquet
+*.jsonl
+
+# ================================
+# Docker
+# ================================
+*.pid
+*.seed
+
+# ================================
+# Secrets
+# ================================
+secrets/
+*.key
+*.pem
+
+# ================================
+# Tavily / API outputs
+# ================================
+tavily_cache/
+api_cache/
+
+# ================================
+# Temporary files
+# ================================
+tmp/
+temp/
+*.tmp
+*.temp

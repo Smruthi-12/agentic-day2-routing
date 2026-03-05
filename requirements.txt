@@ -1,0 +1,9 @@
+# Utilities
+python-dotenv
+
+
+# Core Dependencies
+langchain
+langchain-openai
+langchain-core
+langchain_google_genai
